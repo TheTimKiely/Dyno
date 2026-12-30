@@ -1,5 +1,9 @@
 # Dyno
 
+Dyno is a method for building software when AI agents do much of the engineering: it runs from the business case to checking that the benefits arrived, and a person makes the decision at each stage.
+
+![Dyno's 19 stages in three phases, with the seven approvals a person gives and the one automated check marked between the stages](docs/images/dyno-stages.svg)
+
 Dyno is an expanded software development lifecycle (SDLC) for value realization and a business-driven methodology for AI-assisted software engineering. It integrates business problem analysis, benefits realization, specification-driven development, information architecture, independent verification, and automated guardrails with human decision gates.
 
 Its central principle is that **every stage produces an artifact optimized for a specific human decision**. Humans establish the business objective, judge the evidence, approve consequential design and scope decisions, and evaluate realized outcomes. AI agents help investigate, draft, implement, and review within the approved boundaries. Dyno starts with the business problem and follows the investment through operational impact and benefits realization. Human responsibility centers on business outcomes, architecture, information integrity, and governance.

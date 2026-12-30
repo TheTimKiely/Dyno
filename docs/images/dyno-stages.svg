@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="638" viewBox="0 0 1260 638" role="img" aria-labelledby="title desc">
+<title id="title">Dyno: 19 stages and 7 human decisions</title>
+<desc id="desc">Three phases: investigate and fund (stages 1 to 6), design, implement and verify (stages 7 to 13), and operate and reconsider the investment (stages 14 to 19). Human approvals: fund after stage 6, design and scope after stage 11, accept after stage 13, release after stage 14, rollout after stage 15 and benefits after stage 18. An automated check verifies the change during stages 12 and 13.</desc>
+<rect x="0.5" y="0.5" width="1259" height="637" rx="14" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="32" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#1f2328" text-anchor="start">Dyno: 19 stages, 7 human decisions</text>
+<text x="32" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#59636e" text-anchor="start">Every stage produces the evidence for a decision a person makes. The marked gates are the approvals Dyno records.</text>
+<rect x="32" y="118" width="374" height="312" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<path d="M32 130 a12 12 0 0 1 12 -12 h350 a12 12 0 0 1 12 12 v46 h-374 z" fill="#ddf4ff"/>
+<line x1="32" y1="176" x2="406" y2="176" stroke="#d1d9e0"/>
+<circle cx="62" cy="147" r="14" fill="#0969da"/>
+<text x="62" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">A</text>
+<text x="84" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0550ae" text-anchor="start">Investigate and fund</text>
+<text x="84" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">Stages 1–6</text>
+<line x1="62" y1="206.0" x2="62" y2="399.0" stroke="#0969da" stroke-opacity="0.35" stroke-width="2"/>
+<circle cx="62" cy="206.0" r="12" fill="#ffffff" stroke="#0969da" stroke-width="1.8"/>
+<text x="62" y="210.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0550ae" text-anchor="middle">1</text>
+<text x="84" y="211.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Business problem identification</text>
+<circle cx="62" cy="238.0" r="12" fill="#ffffff" stroke="#0969da" stroke-width="1.8"/>
+<text x="62" y="242.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0550ae" text-anchor="middle">2</text>
+<text x="84" y="243.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Business process analysis</text>
+<circle cx="62" cy="270.0" r="12" fill="#ffffff" stroke="#0969da" stroke-width="1.8"/>
+<text x="62" y="274.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0550ae" text-anchor="middle">3</text>
+<text x="84" y="275.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Information analysis</text>
+<circle cx="62" cy="302.0" r="12" fill="#ffffff" stroke="#0969da" stroke-width="1.8"/>
+<text x="62" y="306.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0550ae" text-anchor="middle">4</text>
+<text x="84" y="307.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Alternatives analysis</text>
+<circle cx="62" cy="334.0" r="12" fill="#ffffff" stroke="#0969da" stroke-width="1.8"/>
+<text x="62" y="338.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0550ae" text-anchor="middle">5</text>
+<text x="84" y="339.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Benefits realization planning</text>
+<circle cx="62" cy="366.0" r="12" fill="#ffffff" stroke="#0969da" stroke-width="1.8"/>
+<text x="62" y="370.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0550ae" text-anchor="middle">6</text>
+<text x="84" y="371.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Investment authorization</text>
+<rect x="46" y="386.0" width="346" height="26" rx="13" fill="#0969da"/>
+<rect x="59.5" y="394.5" width="9" height="9" fill="#ffffff" transform="rotate(45 64 399.0)"/>
+<text x="78" y="403.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff"><tspan font-weight="700">Fund</tspan><tspan font-weight="400">&#160;· approve the business case</tspan></text>
+<line x1="413" y1="147.0" x2="433" y2="147.0" stroke="#8c959f" stroke-width="2"/><path d="M431 141.0 L439 147.0 L431 153.0" fill="none" stroke="#8c959f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="442" y="118" width="374" height="446" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<path d="M442 130 a12 12 0 0 1 12 -12 h350 a12 12 0 0 1 12 12 v46 h-374 z" fill="#dafbe1"/>
+<line x1="442" y1="176" x2="816" y2="176" stroke="#d1d9e0"/>
+<circle cx="472" cy="147" r="14" fill="#1a7f37"/>
+<text x="472" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">B</text>
+<text x="494" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#116329" text-anchor="start">Design, implement and verify</text>
+<text x="494" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">Stages 7–13</text>
+<line x1="472" y1="206.0" x2="472" y2="533.0" stroke="#1a7f37" stroke-opacity="0.35" stroke-width="2"/>
+<circle cx="472" cy="206.0" r="12" fill="#ffffff" stroke="#1a7f37" stroke-width="1.8"/>
+<text x="472" y="210.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#116329" text-anchor="middle">7</text>
+<text x="494" y="211.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Requirements engineering</text>
+<circle cx="472" cy="238.0" r="12" fill="#ffffff" stroke="#1a7f37" stroke-width="1.8"/>
+<text x="472" y="242.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#116329" text-anchor="middle">8</text>
+<text x="494" y="243.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Functional and domain design</text>
+<circle cx="472" cy="270.0" r="12" fill="#ffffff" stroke="#1a7f37" stroke-width="1.8"/>
+<text x="472" y="274.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#116329" text-anchor="middle">9</text>
+<text x="494" y="275.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Technical architecture</text>
+<circle cx="472" cy="302.0" r="12" fill="#ffffff" stroke="#1a7f37" stroke-width="1.8"/>
+<text x="472" y="306.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#116329" text-anchor="middle">10</text>
+<text x="494" y="307.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Information and measurement architecture</text>
+<circle cx="472" cy="334.0" r="12" fill="#ffffff" stroke="#1a7f37" stroke-width="1.8"/>
+<text x="472" y="338.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#116329" text-anchor="middle">11</text>
+<text x="494" y="339.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Implementation planning</text>
+<rect x="456" y="354.0" width="346" height="26" rx="13" fill="#1a7f37"/>
+<rect x="469.5" y="362.5" width="9" height="9" fill="#ffffff" transform="rotate(45 474 367.0)"/>
+<text x="488" y="371.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff"><tspan font-weight="700">Design</tspan><tspan font-weight="400">&#160;· approve a frozen design</tspan></text>
+<rect x="456" y="388.0" width="346" height="26" rx="13" fill="#1a7f37"/>
+<rect x="469.5" y="396.5" width="9" height="9" fill="#ffffff" transform="rotate(45 474 401.0)"/>
+<text x="488" y="405.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff"><tspan font-weight="700">Scope</tspan><tspan font-weight="400">&#160;· authorize one increment</tspan></text>
+<circle cx="472" cy="434.0" r="12" fill="#ffffff" stroke="#1a7f37" stroke-width="1.8"/>
+<text x="472" y="438.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#116329" text-anchor="middle">12</text>
+<text x="494" y="439.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">AI implementation</text>
+<circle cx="472" cy="466.0" r="12" fill="#ffffff" stroke="#1a7f37" stroke-width="1.8"/>
+<text x="472" y="470.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#116329" text-anchor="middle">13</text>
+<text x="494" y="471.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Independent verification</text>
+<rect x="456" y="486.0" width="346" height="26" rx="13" fill="#ffffff" stroke="#1a7f37" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="474" cy="499.0" r="5" fill="none" stroke="#1a7f37" stroke-width="1.8"/><circle cx="474" cy="499.0" r="1.6" fill="#1a7f37"/>
+<text x="488" y="503.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#116329"><tspan font-weight="700">Verify</tspan><tspan font-weight="400">&#160;· automated check of the change</tspan></text>
+<rect x="456" y="520.0" width="346" height="26" rx="13" fill="#1a7f37"/>
+<rect x="469.5" y="528.5" width="9" height="9" fill="#ffffff" transform="rotate(45 474 533.0)"/>
+<text x="488" y="537.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff"><tspan font-weight="700">Accept</tspan><tspan font-weight="400">&#160;· accept the reviewed revision</tspan></text>
+<line x1="823" y1="147.0" x2="843" y2="147.0" stroke="#8c959f" stroke-width="2"/><path d="M841 141.0 L849 147.0 L841 153.0" fill="none" stroke="#8c959f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="852" y="118" width="374" height="380" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<path d="M852 130 a12 12 0 0 1 12 -12 h350 a12 12 0 0 1 12 12 v46 h-374 z" fill="#fbefff"/>
+<line x1="852" y1="176" x2="1226" y2="176" stroke="#d1d9e0"/>
+<circle cx="882" cy="147" r="14" fill="#8250df"/>
+<text x="882" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">C</text>
+<text x="904" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#6639ba" text-anchor="start">Operate and reconsider the investment</text>
+<text x="904" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">Stages 14–19</text>
+<line x1="882" y1="206.0" x2="882" y2="468.0" stroke="#8250df" stroke-opacity="0.35" stroke-width="2"/>
+<circle cx="882" cy="206.0" r="12" fill="#ffffff" stroke="#8250df" stroke-width="1.8"/>
+<text x="882" y="210.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#6639ba" text-anchor="middle">14</text>
+<text x="904" y="211.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Release readiness</text>
+<rect x="866" y="226.0" width="346" height="26" rx="13" fill="#8250df"/>
+<rect x="879.5" y="234.5" width="9" height="9" fill="#ffffff" transform="rotate(45 884 239.0)"/>
+<text x="898" y="243.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff"><tspan font-weight="700">Release</tspan><tspan font-weight="400">&#160;· authorize the release</tspan></text>
+<circle cx="882" cy="272.0" r="12" fill="#ffffff" stroke="#8250df" stroke-width="1.8"/>
+<text x="882" y="276.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#6639ba" text-anchor="middle">15</text>
+<text x="904" y="277.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Deployment and adoption</text>
+<rect x="866" y="292.0" width="346" height="26" rx="13" fill="#8250df"/>
+<rect x="879.5" y="300.5" width="9" height="9" fill="#ffffff" transform="rotate(45 884 305.0)"/>
+<text x="898" y="309.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff"><tspan font-weight="700">Rollout</tspan><tspan font-weight="400">&#160;· confirm who was exposed</tspan></text>
+<circle cx="882" cy="338.0" r="12" fill="#ffffff" stroke="#8250df" stroke-width="1.8"/>
+<text x="882" y="342.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#6639ba" text-anchor="middle">16</text>
+<text x="904" y="343.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Operational impact evaluation</text>
+<circle cx="882" cy="370.0" r="12" fill="#ffffff" stroke="#8250df" stroke-width="1.8"/>
+<text x="882" y="374.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#6639ba" text-anchor="middle">17</text>
+<text x="904" y="375.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Benefits realization</text>
+<circle cx="882" cy="402.0" r="12" fill="#ffffff" stroke="#8250df" stroke-width="1.8"/>
+<text x="882" y="406.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#6639ba" text-anchor="middle">18</text>
+<text x="904" y="407.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Investment review</text>
+<rect x="866" y="422.0" width="346" height="26" rx="13" fill="#8250df"/>
+<rect x="879.5" y="430.5" width="9" height="9" fill="#ffffff" transform="rotate(45 884 435.0)"/>
+<text x="898" y="439.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff"><tspan font-weight="700">Benefits</tspan><tspan font-weight="400">&#160;· record the investment decision</tspan></text>
+<circle cx="882" cy="468.0" r="12" fill="#ffffff" stroke="#8250df" stroke-width="1.8"/>
+<text x="882" y="472.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#6639ba" text-anchor="middle">19</text>
+<text x="904" y="473.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Organizational learning</text>
+<rect x="32" y="591" width="26" height="26" rx="13" fill="#0969da"/>
+<rect x="40.5" y="599.5" width="9" height="9" fill="#ffffff" transform="rotate(45 45 604)"/>
+<text x="68" y="609" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="start">A person decides, and Dyno records the approval (7 gates)</text>
+<rect x="462" y="591" width="26" height="26" rx="13" fill="#ffffff" stroke="#1a7f37" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="475" cy="604" r="5" fill="none" stroke="#1a7f37" stroke-width="1.8"/><circle cx="475" cy="604" r="1.6" fill="#1a7f37"/>
+<text x="498" y="609" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="start">Automated check (1)</text>
+<text x="1228" y="609" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#59636e" text-anchor="end">Stage 19 also runs throughout: lessons become guidance after a review.</text>
+</svg>
