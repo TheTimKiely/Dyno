@@ -1,0 +1,89 @@
+{
+  "nodes": {
+    "S1": {
+      "kind": "source",
+      "field": "support.minutes",
+      "definition": "6,000 handling minutes for the selected cases.",
+      "owner": "Support operations",
+      "quality": "Count paid handling time once per case and agent. Remove overlaps.",
+      "classification": "Synthetic"
+    },
+    "S2": {
+      "kind": "source",
+      "field": "finance.hourly_rate",
+      "definition": "30.00 USD per paid hour for this cohort.",
+      "owner": "Finance",
+      "quality": "Use the approved rate for the same period and team.",
+      "classification": "Synthetic"
+    },
+    "S3": {
+      "kind": "source",
+      "field": "billing.ai_cost",
+      "definition": "90.00 USD of AI charges allocated to the cohort.",
+      "owner": "FinOps",
+      "quality": "Reconcile to the bill and exclude unrelated activity.",
+      "classification": "Synthetic"
+    },
+    "S4": {
+      "kind": "source",
+      "field": "service.resolved",
+      "definition": "300 distinct resolved complaints in the same cohort.",
+      "owner": "Service owner",
+      "quality": "Count each qualifying complaint once. Apply the agreed reopening window.",
+      "classification": "Synthetic"
+    },
+    "T1": {
+      "kind": "transform",
+      "field": "cost.labor",
+      "definition": "3,000.00 USD in handling costs.",
+      "unit": "USD",
+      "inputs": [
+        "S1",
+        "S2"
+      ],
+      "formula": "S1 × S2 ÷ 60",
+      "quality": "Use minutes for S1 and an hourly rate for S2.",
+      "owner": "Service finance lead",
+      "version": "v1",
+      "implementation": "examples/complaints/cost.py",
+      "check": "complaint-cost"
+    },
+    "T2": {
+      "kind": "transform",
+      "field": "cost.in_scope",
+      "definition": "3,090.00 USD in labor and AI costs.",
+      "unit": "USD",
+      "inputs": [
+        "T1",
+        "S3"
+      ],
+      "formula": "T1 + S3",
+      "quality": "Use one currency and cost period. Exclude duplicated charges.",
+      "owner": "Service finance lead",
+      "version": "v1",
+      "implementation": "examples/complaints/cost.py",
+      "check": "complaint-cost"
+    },
+    "F1": {
+      "kind": "financial",
+      "field": "cost.per_resolution",
+      "definition": "10.30 USD per resolved complaint. This unit cost alone cannot substantiate savings.",
+      "unit": "USD per resolved complaint",
+      "inputs": [
+        "T2",
+        "S4"
+      ],
+      "formula": "T2 ÷ S4, rounded half up to cents",
+      "quality": "Reject zero resolutions. Audit cohort and period alignment.",
+      "owner": "Service finance lead",
+      "version": "v1",
+      "implementation": "examples/complaints/cost.py",
+      "check": "complaint-cost"
+    }
+  },
+  "benefits": {
+    "B1": [
+      "F1"
+    ]
+  }
+}

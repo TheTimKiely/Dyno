@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-pPLz93/H7nhLpVKR+l/rFcsvSUIhQ8lPXfemzciu5gU='; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Planned flow · Cost per resolved complaint · Fictional example</title><style>
+*{box-sizing:border-box}
+body{margin:0;background:#eff3f6;color:#173448;font:15px/1.5 system-ui,sans-serif}
+main{max-width:1320px;margin:auto;padding:clamp(10px,3vw,42px)}
+header{background:#133349;color:#fff;padding:24px clamp(18px,3vw,36px);border-radius:15px 15px 0 0}
+small,.card span,dt{font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:750}
+small{color:#94e5d6}
+h1,h2,dd{overflow-wrap:anywhere}
+h1{margin:6px 0;font-size:clamp(22px,3vw,31px);line-height:1.2}
+p{margin:0;max-width:80ch;color:#d1e1eb}
+.tools,.hint{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#fff;padding:15px 20px}
+.tools span,.hint span{margin-left:auto;color:#475e6e;font-size:13px}
+label{font-weight:650}
+button,select{font:inherit;color:inherit;cursor:pointer;border:1px solid #95adbd;background:white;border-radius:7px;padding:6px 12px}
+select{max-width:100%;width:320px}
+button:hover,button:focus-visible,select:focus-visible{outline:3px solid #087261;outline-offset:1px}
+.scroll{overflow:auto;max-height:56vh;background:radial-gradient(#dbe6ee 1px,transparent 1px) 0 0 / 14px 14px,#f9fbfc;
+border-block:1px solid #dce6eb;scroll-padding:12px}
+.map{position:relative;margin:auto}
+path{fill:none;stroke:#7390a1;stroke-width:1.7}
+path.hot{stroke:#066b60;stroke-width:2.35}
+.card{position:absolute;display:block;width:200px;height:92px;text-align:left;padding:8px 11px;
+border-radius:10px;border-color:#bacbd6;border-left:5px solid var(--key);box-shadow:0 2px 4px #1533490d}
+.source{--key:#116855}.transform{--key:#255b98}.metric{--key:#70428f}.financial{--key:#924606}
+.card span{color:var(--key)}.card b{font:12px monospace;float:right;max-width:82px;text-overflow:ellipsis;overflow:hidden}
+.card strong{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.35;overflow:hidden;overflow-wrap:anywhere;margin-top:4px}
+.card[aria-pressed=true]{background:#e4f7f2;outline:3px solid #087261;outline-offset:1px}
+.card.dim{background:#f0f4f7;color:#566d7b;border-left-color:#acbfce}.card.dim span{color:#536879}
+path.dim{opacity:.23}
+.hint{border-radius:0 0 15px 15px;color:#385566;font-size:14px;padding-block:12px}
+article{background:#fff;border-radius:14px;margin-top:16px;padding:19px 22px}
+h2{margin:0 0 16px;font-size:19px}
+dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr));gap:12px 18px}
+dl div{border-top:1px solid #dfe8ee;padding-top:7px}
+dt{color:#496778;margin-bottom:4px}
+dd{margin:0;white-space:pre-wrap}
+.link{font:14px monospace;color:#005f55;padding:3px 8px}
+@media print{.scroll{max-height:none}.card{box-shadow:none}main{padding:0}article{break-inside:avoid}}
+</style></head>
+<body data-start="6"><main>
+<header><small>planned · Information flow</small><h1>Cost per resolved complaint · Fictional example</h1><p>Proposed flow for review. Confirm the inputs, formulas and checks before design approval.</p></header>
+<div class="tools"><label for="pick">Trace a field</label>
+<select id="pick"><option value="">All fields</option><option value="0">S1 · support.minutes</option><option value="1">S2 · finance.hourly_rate</option><option value="2">S3 · billing.ai_cost</option><option value="3">S4 · service.resolved</option><option value="4">T1 · cost.labor</option><option value="5">T2 · cost.in_scope</option><option value="6">F1 · cost.per_resolution</option></select>
+<button id="clear">Reset</button><span>7 fields · 6 links</span></div>
+<section class="scroll" aria-label="Flow diagram" tabindex="0">
+<div class="map" style="width:1026px;height:484px">
+<svg width="1026" height="484" aria-hidden="true">
+<defs><marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+<polygon points="0,0 6,3 0,6" fill="#486677"/></marker></defs>
+<path data-a="0" data-b="4" d="M220 68 C254 68 248 226 278 226" marker-end="url(#arrow)"/><path data-a="1" data-b="4" d="M220 184 C254 184 248 226 278 226" marker-end="url(#arrow)"/><path data-a="4" data-b="5" d="M482 226 C516 226 510 234 540 234" marker-end="url(#arrow)"/><path data-a="2" data-b="5" d="M220 300 C254 300 248 292 278 292 H482 C516 292 510 234 540 234" marker-end="url(#arrow)"/><path data-a="5" data-b="6" d="M744 234 C778 234 772 242 802 242" marker-end="url(#arrow)"/><path data-a="3" data-b="6" d="M220 416 C254 416 248 308 278 308 H482 C516 308 510 300 540 300 H744 C778 300 772 242 802 242" marker-end="url(#arrow)"/></svg><button class="card source" id="n0" data-select="0" style="left:20px;top:22px" title="S1 · support.minutes"><span>source</span><b>S1</b><strong>support.minutes</strong></button><button class="card source" id="n1" data-select="1" style="left:20px;top:138px" title="S2 · finance.hourly_rate"><span>source</span><b>S2</b><strong>finance.hourly_rate</strong></button><button class="card source" id="n2" data-select="2" style="left:20px;top:254px" title="S3 · billing.ai_cost"><span>source</span><b>S3</b><strong>billing.ai_cost</strong></button><button class="card source" id="n3" data-select="3" style="left:20px;top:370px" title="S4 · service.resolved"><span>source</span><b>S4</b><strong>service.resolved</strong></button><button class="card transform" id="n4" data-select="4" style="left:282px;top:180px" title="T1 · cost.labor"><span>transform</span><b>T1</b><strong>cost.labor</strong></button><button class="card transform" id="n5" data-select="5" style="left:544px;top:188px" title="T2 · cost.in_scope"><span>transform</span><b>T2</b><strong>cost.in_scope</strong></button><button class="card financial" id="n6" data-select="6" style="left:806px;top:196px" title="F1 · cost.per_resolution"><span>financial</span><b>F1</b><strong>cost.per_resolution</strong></button></div></section>
+<div class="hint">Arrows run from inputs to consumers. Select a field to trace its sources and effects.
+<span>Graph fingerprint · 411c97b78c64</span></div>
+<noscript>Interactive highlighting requires JavaScript. All field details appear below.</noscript>
+<section aria-label="Field details" aria-live="polite"><article id="a0"><h2>S1 · support.minutes</h2><dl><div><dt>Definition</dt><dd>6,000 handling minutes for the selected cases.</dd></div><div><dt>Owner</dt><dd>Support operations</dd></div><div><dt>Classification</dt><dd>Synthetic</dd></div><div><dt>Quality rule</dt><dd>Count paid handling time once per case and agent. Remove overlaps.</dd></div><div><dt>Feeds</dt><dd><button class="link" data-select="4">T1</button></dd></div></dl></article><article id="a1"><h2>S2 · finance.hourly_rate</h2><dl><div><dt>Definition</dt><dd>30.00 USD per paid hour for this cohort.</dd></div><div><dt>Owner</dt><dd>Finance</dd></div><div><dt>Classification</dt><dd>Synthetic</dd></div><div><dt>Quality rule</dt><dd>Use the approved rate for the same period and team.</dd></div><div><dt>Feeds</dt><dd><button class="link" data-select="4">T1</button></dd></div></dl></article><article id="a2"><h2>S3 · billing.ai_cost</h2><dl><div><dt>Definition</dt><dd>90.00 USD of AI charges allocated to the cohort.</dd></div><div><dt>Owner</dt><dd>FinOps</dd></div><div><dt>Classification</dt><dd>Synthetic</dd></div><div><dt>Quality rule</dt><dd>Reconcile to the bill and exclude unrelated activity.</dd></div><div><dt>Feeds</dt><dd><button class="link" data-select="5">T2</button></dd></div></dl></article><article id="a3"><h2>S4 · service.resolved</h2><dl><div><dt>Definition</dt><dd>300 distinct resolved complaints in the same cohort.</dd></div><div><dt>Owner</dt><dd>Service owner</dd></div><div><dt>Classification</dt><dd>Synthetic</dd></div><div><dt>Quality rule</dt><dd>Count each qualifying complaint once. Apply the agreed reopening window.</dd></div><div><dt>Feeds</dt><dd><button class="link" data-select="6">F1</button></dd></div></dl></article><article id="a4"><h2>T1 · cost.labor</h2><dl><div><dt>Definition</dt><dd>3,000.00 USD in handling costs.</dd></div><div><dt>Owner</dt><dd>Service finance lead</dd></div><div><dt>Quality rule</dt><dd>Use minutes for S1 and an hourly rate for S2.</dd></div><div><dt>Formula</dt><dd>S1 × S2 ÷ 60</dd></div><div><dt>Unit</dt><dd>USD</dd></div><div><dt>Version</dt><dd>v1</dd></div><div><dt>Implementation</dt><dd>examples/complaints/cost.py</dd></div><div><dt>Check</dt><dd>complaint-cost</dd></div><div><dt>Inputs</dt><dd><button class="link" data-select="0">S1</button> <button class="link" data-select="1">S2</button></dd></div><div><dt>Feeds</dt><dd><button class="link" data-select="5">T2</button></dd></div></dl></article><article id="a5"><h2>T2 · cost.in_scope</h2><dl><div><dt>Definition</dt><dd>3,090.00 USD in labor and AI costs.</dd></div><div><dt>Owner</dt><dd>Service finance lead</dd></div><div><dt>Quality rule</dt><dd>Use one currency and cost period. Exclude duplicated charges.</dd></div><div><dt>Formula</dt><dd>T1 + S3</dd></div><div><dt>Unit</dt><dd>USD</dd></div><div><dt>Version</dt><dd>v1</dd></div><div><dt>Implementation</dt><dd>examples/complaints/cost.py</dd></div><div><dt>Check</dt><dd>complaint-cost</dd></div><div><dt>Inputs</dt><dd><button class="link" data-select="4">T1</button> <button class="link" data-select="2">S3</button></dd></div><div><dt>Feeds</dt><dd><button class="link" data-select="6">F1</button></dd></div></dl></article><article id="a6"><h2>F1 · cost.per_resolution</h2><dl><div><dt>Definition</dt><dd>10.30 USD per resolved complaint. This unit cost alone cannot substantiate savings.</dd></div><div><dt>Owner</dt><dd>Service finance lead</dd></div><div><dt>Quality rule</dt><dd>Reject zero resolutions. Audit cohort and period alignment.</dd></div><div><dt>Formula</dt><dd>T2 ÷ S4, rounded half up to cents</dd></div><div><dt>Unit</dt><dd>USD per resolved complaint</dd></div><div><dt>Version</dt><dd>v1</dd></div><div><dt>Implementation</dt><dd>examples/complaints/cost.py</dd></div><div><dt>Check</dt><dd>complaint-cost</dd></div><div><dt>Inputs</dt><dd><button class="link" data-select="5">T2</button> <button class="link" data-select="3">S4</button></dd></div><div><dt>Benefit</dt><dd>B1</dd></div></dl></article></section>
+</main><script>
+'use strict';
+const find=id=>document.getElementById(id);
+const paths=[...document.querySelectorAll('path[data-a]')];
+const cards=[...document.querySelectorAll('.card')];
+const up=new Map(),down=new Map();
+cards.forEach(b=>{up.set(b.dataset.select,[]);down.set(b.dataset.select,[])});
+paths.forEach(({dataset:{a,b}})=>{up.get(b).push(a);down.get(a).push(b)});
+function visit(start,index){
+  const seen=new Set(),todo=[start];
+  while(todo.length){
+    const id=todo.pop();
+    if(seen.has(id))continue;
+    seen.add(id);
+    for(const next of index.get(id))todo.push(next);
+  }
+  return seen;
+}
+function show(id){
+  const active=id!=='',sources=active?visit(id,up):null,targets=active?visit(id,down):null;
+  find('pick').value=id;
+  cards.forEach(card=>{
+    const k=card.dataset.select;
+    card.classList.toggle('dim',active&&!sources.has(k)&&!targets.has(k));
+    card.setAttribute('aria-pressed',String(k===id));
+    find('a'+k).hidden=active&&id!==k;
+  });
+  for(const edge of paths){
+    const {a,b}=edge.dataset;
+    const hot=active&&(sources.has(b)||targets.has(a));
+    edge.classList.toggle('hot',hot);
+    edge.classList.toggle('dim',active&&!hot);
+  }
+  if(active){
+    const target=find('n'+id),viewport=target.closest('.scroll');
+    viewport.scrollLeft=target.offsetLeft+(target.offsetWidth-viewport.clientWidth)/2;
+    viewport.scrollTop=target.offsetTop+(target.offsetHeight-viewport.clientHeight)/2;
+  }
+}
+find('pick').addEventListener('change',event=>show(event.target.value));
+find('clear').addEventListener('click',()=>show(''));
+for(const el of document.querySelectorAll('[data-select]')){
+  el.addEventListener('click',()=>{
+    const id=el.dataset.select;
+    show(id);
+    if(el.classList.contains('link'))find('n'+id).focus({preventScroll:true});
+  });
+}
+show(document.body.dataset.start);
+</script></body></html>
